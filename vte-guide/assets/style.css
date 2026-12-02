@@ -5,6 +5,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "DM Sans",system-ui,sans-serif}
 html[lang=ar] body{font-family:"Alexandria",system-ui,sans-serif;line-height:1.85}
 a{color:var(--brand-2)}
+a[href^="tel:"] bdi,a[href^="https://wa.me"] bdi{white-space:nowrap}
 .top{background:linear-gradient(135deg,#1e6d90,#288bb6);color:#fff}
 .bar,.tabs,.doc,.foot{max-width:760px;margin:0 auto;padding-inline:16px}
 .bar{display:flex;align-items:center;justify-content:space-between;padding-block:16px}
